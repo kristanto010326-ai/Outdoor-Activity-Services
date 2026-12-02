@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WOLF INDONESIA | Wildlife Offered Learning & Friendship — Outbound & Outdoor Activities</title>
+    <meta name="description" content="WOLF INDONESIA - Penyedia jasa Outbound Training, Latihan Dasar Kepemimpinan, Family Gathering, Team Building, Flying Fox, Panahan, dan Outdoor Activities profesional.">
+    
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        wolf: {
+                            maroon: '#8B0000',
+                            crimson: '#991B1B',
+                            darkRed: '#5C0000',
+                            gold: '#B48A1E',
+                            amber: '#D97706',
+                            forest: '#14532D',
+                            dark: '#0F1115',
+                            card: '#181B20'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased selection:bg-wolf-maroon selection:text-white">
+
+    <!-- ==================== NAVBAR RESPONSIF ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-wolf-dark/95 backdrop-blur-md border-b border-white/10 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo SVG & Nama -->
+                <a href="#beranda" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-wolf-maroon to-wolf-darkRed p-1.5 flex items-center justify-center shadow-md border border-wolf-gold/40 group-hover:scale-105 transition-transform">
+                        <!-- Custom SVG Logo Kepala Serigala Gagah -->
+                        <svg viewBox="0 0 100 100" class="w-full h-full fill-white" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 14 L34 26 L50 22 L66 26 L82 14 L76 36 L86 46 L78 54 L84 64 L70 68 L64 84 L50 94 L36 84 L30 68 L16 64 L22 54 L14 46 L24 36 Z" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+                            <path d="M23 22 L35 32 L50 28 L65 32 L77 22 L70 38 L78 46 L68 50 L62 42 L50 46 L38 42 L32 50 L22 46 L30 38 Z" fill="white"/>
+                            <!-- Mata Serigala -->
+                            <polygon points="32,43 44,47 36,50" fill="#8B0000"/>
+                            <polygon points="68,43 56,47 64,50" fill="#8B0000"/>
+                            <!-- Hidung & Moncong -->
+                            <polygon points="45,57 55,57 50,63" fill="white"/>
+                            <path d="M36 66 L50 63 L64 66 L58 76 L50 72 L42 76 Z" fill="white"/>
+                            <!-- Rahang & Janggut -->
+                            <path d="M33 75 L42 82 L50 78 L58 82 L67 75 L60 88 L50 93 L40 88 Z" fill="white"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="text-white font-black text-xl sm:text-2xl tracking-wider leading-none">WOLF</span>
+                            <span class="text-red-500 font-extrabold text-sm sm:text-base tracking-widest leading-none">INDONESIA</span>
+                        </div>
+                        <p class="text-[10px] sm:text-[11px] text-amber-400 font-medium tracking-wide mt-0.5">Wildlife Offered Learning & Friendship</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-7">
+                    <a href="#beranda" class="text-sm font-medium text-stone-200 hover:text-amber-400 transition-colors">Beranda</a>
+                    <a href="#program" class="text-sm font-medium text-stone-200 hover:text-amber-400 transition-colors">Program</a>
+                    <a href="#permainan" class="text-sm font-medium text-stone-200 hover:text-amber-400 transition-colors">Permainan</a>
+                    <a href="#paket" class="text-sm font-medium text-stone-200 hover:text-amber-400 transition-colors">Paket Harga</a>
+                    <a href="#galeri" class="text-sm font-medium text-stone-200 hover:text-amber-400 transition-colors">Galeri</a>
+                    <a href="#kontak" class="text-sm font-medium text-stone-200 hover:text-amber-400 transition-colors">Kontak</a>
+                </nav>
+
+                <!-- CTA Button Desktop & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/6281326443432?text=Halo%20WOLF%20INDONESIA%2C%20saya%20ingin%20konsultasi%20mengenai%20program%20Outbound%20%26%20Outdoor%20Activities." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-wolf-forest hover:from-emerald-500 hover:to-emerald-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-lg shadow-emerald-950/50 transition-all transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Booking WhatsApp</span>
+                    </a>
+
+                    <button id="mobile-menu-btn" aria-label="Buka Menu" class="lg:hidden p-2.5 rounded-xl text-stone-200 hover:text-white hover:bg-white/10 transition-colors">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-wolf-dark border-t border-white/10 px-4 pt-3 pb-6 space-y-2 shadow-2xl">
+            <a href="#beranda" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-200 hover:bg-white/10 hover:text-amber-400 font-medium">Beranda</a>
+            <a href="#program" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-200 hover:bg-white/10 hover:text-amber-400 font-medium">Program Layanan (10)</a>
+            <a href="#permainan" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-200 hover:bg-white/10 hover:text-amber-400 font-medium">Jenis Permainan</a>
+            <a href="#paket" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-200 hover:bg-white/10 hover:text-amber-400 font-medium">Paket Harga Promo</a>
+            <a href="#galeri" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-200 hover:bg-white/10 hover:text-amber-400 font-medium">Galeri & Simulasi Booking</a>
+            <a href="#kontak" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-200 hover:bg-white/10 hover:text-amber-400 font-medium">Kontak & Basecamp</a>
+            <div class="pt-2">
+                <a href="https://wa.me/6281326443432?text=Halo%20WOLF%20INDONESIA%2C%20saya%20ingin%20konsultasi%20mengenai%20kegiatan%20Outbound." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex items-center justify-center gap-2 w-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-3 rounded-xl shadow-md">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Booking WhatsApp Sekarang</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="beranda" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-wolf-dark">
+        <!-- Background Image dengan Fallback -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1920&q=80" 
+                 onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/14532D/FFFFFF?text=WOLF+INDONESIA+OUTDOOR';"
+                 alt="Aktivitas Outbound & Team Building WOLF INDONESIA" 
+                 class="w-full h-full object-cover object-center opacity-45 scale-105">
+            <!-- Gradient Overlay Nuansa Maroon, Hijau Hutan & Gelap -->
+            <div class="absolute inset-0 bg-gradient-to-r from-wolf-dark via-wolf-dark/85 to-wolf-maroon/40"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-wolf-dark via-transparent to-wolf-dark/60"></div>
+        </div>
+
+        <!-- Elemen Dekoratif Lingkaran Flyer -->
+        <div class="hidden md:block absolute -right-24 top-28 w-96 h-96 rounded-full bg-wolf-maroon/25 blur-3xl pointer-events-none"></div>
+        <div class="hidden md:block absolute left-1/3 bottom-10 w-80 h-80 rounded-full bg-wolf-gold/20 blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Kolom Kiri: Konten Utama -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-wolf-gold/20 border border-wolf-gold/50 text-amber-300 text-xs sm:text-sm font-semibold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+                        <span>PROMO TERBATAS • UPDATE PER 1 JANUARI 2026</span>
+                    </div>
+
+                    <div class="space-y-2">
+                        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black text-white tracking-tight leading-none">
+                            WOLF <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-red-600 to-amber-500">INDONESIA</span>
+                        </h1>
+                        <p class="text-lg sm:text-2xl font-bold text-amber-400 tracking-wide">
+                            Wildlife Offered Learning &amp; Friendship
+                        </p>
+                        <p class="font-serif italic text-2xl sm:text-3xl text-white/95 pt-1">
+                            “Refresh &amp; Success”
+                        </p>
+                    </div>
+
+                    <p class="text-stone-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Partner profesional penyelenggara <strong>Outbound Training, Latihan Dasar Kepemimpinan (LDK), Family Gathering, Team Building, Outing Class,</strong> dan petualangan alam terbuka yang edukatif, aman, serta penuh kebersamaan untuk Perusahaan, Instansi, Sekolah, maupun Keluarga.
+                    </p>
+
+                    <!-- Tombol Aksi -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#paket" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-wolf-maroon to-red-700 hover:from-red-700 hover:to-wolf-crimson text-white font-bold px-7 py-4 rounded-2xl shadow-xl shadow-red-950/60 border border-red-400/20 transition-all transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-tags text-amber-300"></i>
+                            <span>Lihat Paket Harga</span>
+                        </a>
+                        <a href="https://wa.me/6281326443432?text=Halo%20Bara%20Partha%20(WOLF%20INDONESIA)%2C%20saya%20ingin%20konsultasi%20paket%20kegiatan%20outbound." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-semibold px-7 py-4 rounded-2xl border border-white/25 transition-all">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-xl"></i>
+                            <span>Konsultasi Gratis</span>
+                        </a>
+                    </div>
+
+                    <!-- Highlight Keunggulan Singkat -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-xl mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-black text-amber-400">10+</p>
+                            <p class="text-xs sm:text-sm text-stone-300">Program Unggulan</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-black text-emerald-400">100%</p>
+                            <p class="text-xs sm:text-sm text-stone-300">Safety &amp; Fun</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-black text-red-400">2 Kota</p>
+                            <p class="text-xs sm:text-sm text-stone-300">Jombang &amp; Semarang</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Kartu Visual Kolase Kegiatan -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-white/5 backdrop-blur-md p-4 sm:p-5 rounded-3xl border border-white/15 shadow-2xl">
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="space-y-3">
+                                <div class="relative rounded-2xl overflow-hidden h-44 sm:h-48 group">
+                                    <img src="https://images.unsplash.com/photo-1605540436563-5bca919ae766?auto=format&fit=crop&w=600&q=80" 
+                                         onerror="this.onerror=null;this.src='https://placehold.co/600x400/8B0000/FFFFFF?text=High+Rope+%26+Flying+Fox';"
+                                         alt="Peserta Outbound di Ketinggian High Rope dengan Helm dan Harness Safety" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                    <span class="absolute bottom-2 left-2 bg-black/70 text-white text-xs font-semibold px-2.5 py-1 rounded-lg">High Rope &amp; Flying Fox</span>
+                                </div>
+                                <div class="relative rounded-2xl overflow-hidden h-36 sm:h-40 group">
+                                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=600&q=80" 
+                                         onerror="this.onerror=null;this.src='https://placehold.co/600x400/B48A1E/FFFFFF?text=Team+Building';"
+                                         alt="Team Building & Gathering" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                    <span class="absolute bottom-2 left-2 bg-black/70 text-white text-xs font-semibold px-2.5 py-1 rounded-lg">Team Building</span>
+                                </div>
+                            </div>
+                            <div class="space-y-3 pt-6">
+                                <div class="relative rounded-2xl overflow-hidden h-36 sm:h-40 group">
+                                    <img src="https://images.unsplash.com/photo-1510925758641-869d353cecc7?auto=format&fit=crop&w=600&q=80" 
+                                         onerror="this.onerror=null;this.src='https://placehold.co/600x400/14532D/FFFFFF?text=Archery+Panahan';"
+                                         alt="Archery Panahan" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                    <span class="absolute bottom-2 left-2 bg-black/70 text-white text-xs font-semibold px-2.5 py-1 rounded-lg">Archery / Panahan</span>
+                                </div>
+                                <div class="relative rounded-2xl overflow-hidden h-44 sm:h-48 group">
+                                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=80" 
+                                         onerror="this.onerror=null;this.src='https://placehold.co/600x400/991B1B/FFFFFF?text=Family+Gathering';"
+                                         alt="Family Gathering & Outing Class" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                    <span class="absolute bottom-2 left-2 bg-black/70 text-white text-xs font-semibold px-2.5 py-1 rounded-lg">Family Gathering</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Badge Info Harga Mulai -->
+                        <div class="mt-4 bg-gradient-to-r from-wolf-gold to-amber-600 rounded-2xl p-3.5 flex items-center justify-between text-white shadow-lg">
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-amber-100">Mulai Dari Paket Hemat</p>
+                                <p class="text-lg sm:text-xl font-black">Rp 950.000,- <span class="text-xs font-normal">/ 30–50 orang</span></p>
+                            </div>
+                            <a href="#paket" class="bg-wolf-dark hover:bg-black text-white text-xs font-bold px-3.5 py-2.5 rounded-xl transition-colors">
+                                Pilih Paket <i class="fa-solid fa-arrow-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BAGIAN 10 PROGRAM LAYANAN ==================== -->
+    <section id="program" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-wolf-maroon/10 text-wolf-maroon font-bold text-xs uppercase tracking-widest mb-3">
+                    Layanan Profesional
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-stone-900 tracking-tight">
+                    10 PROGRAM UNGGULAN <span class="text-wolf-maroon">WOLF INDONESIA</span>
+                </h2>
+                <p class="mt-3 text-stone-600 text-base sm:text-lg">
+                    Dirancang khusus untuk membangun karakter kepemimpinan, kekompakan tim, penyegaran pikiran, dan edukasi alam bagi segala usia.
+                </p>
+            </div>
+
+            <!-- Grid 10 Kartu Program -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+                <!-- 1 -->
+                <div class="group bg-stone-50 hover:bg-gradient-to-br hover:from-wolf-maroon hover:to-wolf-darkRed p-6 rounded-2xl border border-stone-200 hover:border-wolf-maroon shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-wolf-maroon/10 group-hover:bg-white/15 text-wolf-maroon group-hover:text-amber-300 flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-900 group-hover:text-white text-base mb-2">Latihan Dasar Kepemimpinan</h3>
+                    <p class="text-xs text-stone-600 group-hover:text-stone-200 leading-relaxed">Pembentukan mental tangguh, disiplin, tanggung jawab, dan jiwa pemimpin bagi pelajar &amp; organisasi.</p>
+                </div>
+
+                <!-- 2 -->
+                <div class="group bg-stone-50 hover:bg-gradient-to-br hover:from-wolf-maroon hover:to-wolf-darkRed p-6 rounded-2xl border border-stone-200 hover:border-wolf-maroon shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-wolf-gold/15 group-hover:bg-white/15 text-wolf-gold group-hover:text-amber-300 flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-900 group-hover:text-white text-base mb-2">Outbound Training</h3>
+                    <p class="text-xs text-stone-600 group-hover:text-stone-200 leading-relaxed">Pelatihan berbasis pengalaman lapangan (experiential learning) untuk meningkatkan kinerja &amp; problem solving.</p>
+                </div>
+
+                <!-- 3 -->
+                <div class="group bg-stone-50 hover:bg-gradient-to-br hover:from-wolf-maroon hover:to-wolf-darkRed p-6 rounded-2xl border border-stone-200 hover:border-wolf-maroon shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-700/10 group-hover:bg-white/15 text-wolf-forest group-hover:text-amber-300 flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-people-roof"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-900 group-hover:text-white text-base mb-2">Family Gathering</h3>
+                    <p class="text-xs text-stone-600 group-hover:text-stone-200 leading-relaxed">Momen kebersamaan hangat dan penuh keceriaan untuk keluarga besar perusahaan maupun komunitas.</p>
+                </div>
+
+                <!-- 4 -->
+                <div class="group bg-stone-50 hover:bg-gradient-to-br hover:from-wolf-maroon hover:to-wolf-darkRed p-6 rounded-2xl border border-stone-200 hover:border-wolf-maroon shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-wolf-maroon/10 group-hover:bg-white/15 text-wolf-maroon group-hover:text-amber-300 flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-people-group"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-900 group-hover:text-white text-base mb-2">Team Building Activities</h3>
+                    <p class="text-xs text-stone-600 group-hover:text-stone-200 leading-relaxed">Simulasi kerjasama tim untuk memperkuat komunikasi, sinergi, dan kepercayaan antar rekan kerja.</p>
+                </div>
+
+                <!-- 5 -->
+                <div class="group bg-stone-50 hover:bg-gradient-to-br hover:from-wolf-maroon hover:to-wolf-darkRed p-6 rounded-2xl border border-stone-200 hover:border-wolf-maroon shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-wolf-gold/15 group-hover:bg-white/15 text-wolf-gold group-hover:text-amber-300 flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-face-laugh-beam"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-900 group-hover:text-white text-base mb-2">Outing Class &amp; Fun Games</h3>
+                    <p class="text-xs text-stone-600 group-hover:text-stone-200 leading-relaxed">Belajar di luar kelas yang menyenangkan, interaktif, dan menyegarkan semangat siswa maupun karyawan.</p>
+                </div>
+
+                <!-- 6 -->
+                <div class="group bg-stone-50 hover:bg-gradient-to-br hover:from-wolf-maroon hover:to-wolf-darkRed p-6 rounded-2xl border border-stone-200 hover:border-wolf-maroon shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-700/10 group-hover:bg-white/15 text-wolf-forest group-hover:text-amber-300 flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-900 group-hover:text-white text-base mb-2">Senam Kesehatan Otak (SKO)</h3>
+                    <p class="text-xs text-stone-600 group-hover:text-stone-200 leading-relaxed">Gerakan senam koordinasi untuk melatih konsentrasi, daya ingat, fokus, dan kebugaran pikiran.</p>
+                </div>
+
+                <!-- 7 -->
+                <div class="group bg-stone-50 hover:bg-gradient-to-br hover:from-wolf-maroon hover:to-wolf-darkRed p-6 rounded-2xl border border-stone-200 hover:border-wolf-maroon shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-wolf-maroon/10 group-hover:bg-white/15 text-wolf-maroon group-hover:text-amber-300 flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-child-reaching"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-900 group-hover:text-white text-base mb-2">Kids Education</h3>
+                    <p class="text-xs text-stone-600 group-hover:text-stone-200 leading-relaxed">Edukasi eksplorasi alam yang aman untuk melatih motorik, keberanian, dan kemandirian anak sejak dini.</p>
+                </div>
+
+                <!-- 8 -->
+                <div class="group bg-stone-50 hover:bg-gradient-to-br hover:from-wolf-maroon hover:to-wolf-darkRed p-6 rounded-2xl border border-stone-200 hover:border-wolf-maroon shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-wolf-gold/15 group-hover:bg-white/15 text-wolf-gold group-hover:text-amber-300 flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-mountain-sun"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-900 group-hover:text-white text-base mb-2">Open Trip</h3>
+                    <p class="text-xs text-stone-600 group-hover:text-stone-200 leading-relaxed">Perjalanan wisata alam terbuka bersama teman-teman baru dengan rute menarik dan fasilitas terorganisir.</p>
+                </div>
+
+                <!-- 9 -->
+                <div class="group bg-stone-50 hover:bg-gradient-to-br hover:from-wolf-maroon hover:to-wolf-darkRed p-6 rounded-2xl border border-stone-200 hover:border-wolf-maroon shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-700/10 group-hover:bg-white/15 text-wolf-forest group-hover:text-amber-300 flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-person-hiking"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-900 group-hover:text-white text-base mb-2">Guide</h3>
+                    <p class="text-xs text-stone-600 group-hover:text-stone-200 leading-relaxed">Pemandu lapangan berpengalaman, ramah, dan bersertifikat untuk mendampingi ekspedisi &amp; wisata Anda.</p>
+                </div>
+
+                <!-- 10 -->
+                <div class="group bg-stone-50 hover:bg-gradient-to-br hover:from-wolf-maroon hover:to-wolf-darkRed p-6 rounded-2xl border border-stone-200 hover:border-wolf-maroon shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-wolf-maroon/10 group-hover:bg-white/15 text-wolf-maroon group-hover:text-amber-300 flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-tree"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-900 group-hover:text-white text-base mb-2">Outdoor Activities</h3>
+                    <p class="text-xs text-stone-600 group-hover:text-stone-200 leading-relaxed">Beragam aktivitas petualangan alam terbuka yang dapat dikustomisasi sesuai kebutuhan acara Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BAGIAN JENIS PERMAINAN ==================== -->
+    <section id="permainan" class="py-20 bg-stone-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-wolf-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-wolf-maroon/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xs uppercase tracking-widest mb-3">
+                        Wahana &amp; Simulasi Seru
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-black tracking-tight">
+                        JENIS PERMAINAN <span class="text-amber-400">OUTBOUND</span>
+                    </h2>
+                </div>
+                <p class="text-stone-400 max-w-md text-sm sm:text-base">
+                    Kombinasi permainan ketangkasan, keberanian, strategi tim, dan keseruan basah maupun kering dengan standar keamanan terjaga.
+                </p>
+            </div>
+
+            <!-- Kartu Visual Utama 4 Permainan Ikonik -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+                <!-- Flying Fox -->
+                <div class="group bg-wolf-card rounded-2xl overflow-hidden border border-white/10 hover:border-amber-500/50 transition-all shadow-lg">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1605540436563-5bca919ae766?auto=format&fit=crop&w=700&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/700x450/8B0000/FFFFFF?text=High+Rope+%26+Flying+Fox';"
+                             alt="Peserta Meluncur dan Meniti High Rope dengan Helm Merah dan Body Harness" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-wolf-card via-transparent to-transparent"></div>
+                        <span class="absolute top-3 right-3 bg-wolf-maroon text-white text-xs font-bold px-3 py-1 rounded-full">High Rope</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-white mb-1.5">Flying Fox</h3>
+                        <p class="text-xs text-stone-400 leading-relaxed">Meluncur dari ketinggian di tengah pepohonan menggunakan tali baja, helm pengaman, dan body harness standar safety.</p>
+                    </div>
+                </div>
+
+                <!-- Archery / Panahan -->
+                <div class="group bg-wolf-card rounded-2xl overflow-hidden border border-white/10 hover:border-amber-500/50 transition-all shadow-lg">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1510925758641-869d353cecc7?auto=format&fit=crop&w=700&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/700x450/B48A1E/FFFFFF?text=Archery+Panahan';"
+                             alt="Archery Panahan" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-wolf-card via-transparent to-transparent"></div>
+                        <span class="absolute top-3 right-3 bg-wolf-gold text-white text-xs font-bold px-3 py-1 rounded-full">Fokus &amp; Akurasi</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-white mb-1.5">Archery / Panahan</h3>
+                        <p class="text-xs text-stone-400 leading-relaxed">Olahraga panahan outdoor yang melatih ketenangan, ketajaman fokus, serta ketepatan membidik sasaran.</p>
+                    </div>
+                </div>
+
+                <!-- Two Line Bridge & Jembatan Titian -->
+                <div class="group bg-wolf-card rounded-2xl overflow-hidden border border-white/10 hover:border-amber-500/50 transition-all shadow-lg">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1533130061792-64b345e4a833?auto=format&fit=crop&w=700&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/700x450/14532D/FFFFFF?text=Two+Line+Bridge';"
+                             alt="Two Line Bridge High Rope di Pepohonan dengan Helm dan Tali Safety" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-wolf-card via-transparent to-transparent"></div>
+                        <span class="absolute top-3 right-3 bg-wolf-forest text-white text-xs font-bold px-3 py-1 rounded-full">Keseimbangan</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-white mb-1.5">Two Line Bridge &amp; Jembatan Titian</h3>
+                        <p class="text-xs text-stone-400 leading-relaxed">Meniti lintasan tali high rope di ketinggian pepohonan dengan helm dan tali pengaman ganda untuk melatih keseimbangan.</p>
+                    </div>
+                </div>
+
+                <!-- Spider Web & Trust Game -->
+                <div class="group bg-wolf-card rounded-2xl overflow-hidden border border-white/10 hover:border-amber-500/50 transition-all shadow-lg">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1526976668912-1a811878dd37?auto=format&fit=crop&w=700&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/700x450/991B1B/FFFFFF?text=Spider+Web+%26+Trust+Game';"
+                             alt="Spider Web & Trust Game" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-wolf-card via-transparent to-transparent"></div>
+                        <span class="absolute top-3 right-3 bg-red-700 text-white text-xs font-bold px-3 py-1 rounded-full">Kerjasama Tim</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-white mb-1.5">Spider Web &amp; Trust Game</h3>
+                        <p class="text-xs text-stone-400 leading-relaxed">Tantangan jaring laba-laba dan simulasi kepercayaan tim di mana setiap anggota saling menopang demi keberhasilan.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Daftar Lengkap 11 Jenis Permainan dari Flyer -->
+            <div class="bg-white/5 border border-white/10 rounded-3xl p-6 sm:p-8">
+                <h3 class="text-lg font-bold text-amber-400 mb-5 flex items-center gap-2">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Daftar Lengkap Wahana &amp; Permainan Tersedia:</span>
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5">
+                    <div class="flex items-center gap-3 bg-wolf-dark/80 px-4 py-3 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-sun text-amber-400"></i>
+                        <span class="text-sm font-medium">Permainan Kering</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-wolf-dark/80 px-4 py-3 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-water text-sky-400"></i>
+                        <span class="text-sm font-medium">Permainan Basah</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-wolf-dark/80 px-4 py-3 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-handshake text-emerald-400"></i>
+                        <span class="text-sm font-medium">Trust Game</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-wolf-dark/80 px-4 py-3 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-bridge text-amber-400"></i>
+                        <span class="text-sm font-medium">Two Line Bridge</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-wolf-dark/80 px-4 py-3 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-bullseye text-red-400"></i>
+                        <span class="text-sm font-medium">Archery / Panahan</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-wolf-dark/80 px-4 py-3 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-spider text-amber-400"></i>
+                        <span class="text-sm font-medium">Spider Web</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-wolf-dark/80 px-4 py-3 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-person-walking text-emerald-400"></i>
+                        <span class="text-sm font-medium">Jembatan Titian</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-wolf-dark/80 px-4 py-3 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-masks-theater text-amber-400"></i>
+                        <span class="text-sm font-medium">Tradisional Game</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-wolf-dark/80 px-4 py-3 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-face-grin-stars text-yellow-400"></i>
+                        <span class="text-sm font-medium">Fun Games</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-wolf-dark/80 px-4 py-3 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-jet-fighter-up text-red-400"></i>
+                        <span class="text-sm font-medium">Flying Fox</span>
+                    </div>
+                    <div class="sm:col-span-2 flex items-center gap-3 bg-gradient-to-r from-wolf-maroon/40 to-wolf-gold/30 px-4 py-3 rounded-xl border border-amber-500/40">
+                        <i class="fa-solid fa-wand-magic-sparkles text-amber-300"></i>
+                        <span class="text-sm font-semibold text-amber-200">Dan Lain Sebagainya (Custom Games Sesuai Request)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BAGIAN PAKET HARGA PROMO ==================== -->
+    <section id="paket" class="py-20 bg-stone-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header Bagian Paket -->
+            <div class="text-center max-w-4xl mx-auto mb-10">
+                <div class="inline-flex items-center gap-2 bg-wolf-maroon text-white px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-wider shadow-md mb-3">
+                    <i class="fa-solid fa-fire text-amber-300"></i>
+                    <span>PROMO TERBATAS • UPDATE PER 1 JANUARI 2026</span>
+                </div>
+                <h2 class="text-2xl sm:text-4xl font-black text-stone-900 tracking-tight uppercase">
+                    PAKET FAMILY / PERUSAHAAN / INSTANSI / ORGANISASI
+                </h2>
+                <p class="mt-3 text-stone-600 text-sm sm:text-base">
+                    Pilih paket outbound terbaik untuk rombongan Anda (Kapasitas standar <strong>30 – 50 orang</strong>). Tersedia pilihan Hemat, Manis, hingga Istimewa Full Service.
+                </p>
+            </div>
+
+            <!-- Filter Tab Kategori Paket -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 mb-10">
+                <button onclick="filterPackages('all')" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-bold bg-wolf-maroon text-white shadow-md transition-all">
+                    Semua Paket (6)
+                </button>
+                <button onclick="filterPackages('hemat')" data-filter="hemat" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white text-stone-700 hover:bg-stone-200 border border-stone-300 transition-all">
+                    Paket Hemat
+                </button>
+                <button onclick="filterPackages('manis')" data-filter="manis" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white text-stone-700 hover:bg-stone-200 border border-stone-300 transition-all">
+                    Paket Manis
+                </button>
+                <button onclick="filterPackages('istimewa')" data-filter="istimewa" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white text-stone-700 hover:bg-stone-200 border border-stone-300 transition-all">
+                    Paket Istimewa (*Full Service)
+                </button>
+            </div>
+
+            <!-- Grid 6 Kartu Paket -->
+            <div id="packages-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                
+                <!-- 1. PAKET HEMAT - A -->
+                <div data-category="hemat" class="package-card bg-white rounded-3xl border border-stone-200 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between overflow-hidden">
+                    <div>
+                        <div class="bg-stone-700 text-white px-6 py-4 flex items-center justify-between">
+                            <span class="font-black tracking-wide text-lg">PAKET HEMAT - A</span>
+                            <span class="text-xs bg-white/20 px-2.5 py-1 rounded-lg font-semibold">30-50 Orang</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="mb-5 pb-5 border-b border-stone-100">
+                                <p class="text-xs text-stone-500 uppercase font-semibold">Investasi Paket</p>
+                                <p class="text-3xl font-black text-stone-900 mt-1">Rp 950.000,-</p>
+                                <p class="text-xs text-emerald-700 font-semibold mt-1"><i class="fa-solid fa-gift mr-1"></i> Termasuk Bonus Istimewa (*S&amp;K)</p>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-wider text-stone-500 mb-3">Fasilitas Termasuk:</p>
+                            <ul class="space-y-2.5 text-sm text-stone-700">
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i><span>Permainan Kering</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i><span>Trust Games</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i><span>Fun Games</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i><span>Ice Breaking</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i><span>Dokumenter</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <a href="https://wa.me/6281326443432?text=Halo%20WOLF%20INDONESIA%2C%20saya%20tertarik%20memesan%20*PAKET%20HEMAT%20-%20A*%20(Rp%20950.000%20%2F%2030-50%20orang).%20Mohon%20info%20jadwal%20dan%20detailnya." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center gap-2 bg-stone-800 hover:bg-wolf-maroon text-white font-bold py-3.5 px-5 rounded-2xl transition-colors shadow-md">
+                            <i class="fa-brands fa-whatsapp text-lg text-emerald-400"></i>
+                            <span>Pesan Paket Ini</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. PAKET HEMAT - B -->
+                <div data-category="hemat" class="package-card bg-white rounded-3xl border border-stone-200 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between overflow-hidden">
+                    <div>
+                        <div class="bg-stone-800 text-white px-6 py-4 flex items-center justify-between">
+                            <span class="font-black tracking-wide text-lg">PAKET HEMAT - B</span>
+                            <span class="text-xs bg-white/20 px-2.5 py-1 rounded-lg font-semibold">30-50 Orang</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="mb-5 pb-5 border-b border-stone-100">
+                                <p class="text-xs text-stone-500 uppercase font-semibold">Investasi Paket</p>
+                                <p class="text-3xl font-black text-stone-900 mt-1">Rp 1.500.000,-</p>
+                                <p class="text-xs text-emerald-700 font-semibold mt-1"><i class="fa-solid fa-gift mr-1"></i> Termasuk Bonus Istimewa (*S&amp;K)</p>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-wider text-stone-500 mb-3">Fasilitas Termasuk:</p>
+                            <ul class="space-y-2.5 text-sm text-stone-700">
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i><span>Permainan Kering</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-sky-600 mt-1"></i><span><strong>Permainan Basah</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i><span>Trust Games</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i><span>Fun Games</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i><span>Ice Breaking</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i><span>Dokumenter</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <a href="https://wa.me/6281326443432?text=Halo%20WOLF%20INDONESIA%2C%20saya%20tertarik%20memesan%20*PAKET%20HEMAT%20-%20B*%20(Rp%201.500.000%20%2F%2030-50%20orang).%20Mohon%20info%20jadwal%20dan%20detailnya." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center gap-2 bg-stone-800 hover:bg-wolf-maroon text-white font-bold py-3.5 px-5 rounded-2xl transition-colors shadow-md">
+                            <i class="fa-brands fa-whatsapp text-lg text-emerald-400"></i>
+                            <span>Pesan Paket Ini</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. PAKET MANIS - A -->
+                <div data-category="manis" class="package-card bg-white rounded-3xl border-2 border-wolf-gold/60 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between overflow-hidden">
+                    <div>
+                        <div class="bg-gradient-to-r from-wolf-gold to-amber-600 text-white px-6 py-4 flex items-center justify-between">
+                            <span class="font-black tracking-wide text-lg">PAKET MANIS - A</span>
+                            <span class="text-xs bg-black/25 px-2.5 py-1 rounded-lg font-semibold">30-50 Orang</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="mb-5 pb-5 border-b border-stone-100">
+                                <p class="text-xs text-stone-500 uppercase font-semibold">Investasi Paket</p>
+                                <p class="text-3xl font-black text-amber-700 mt-1">Rp 2.300.000,-</p>
+                                <p class="text-xs text-emerald-700 font-semibold mt-1"><i class="fa-solid fa-gift mr-1"></i> Termasuk Hadiah Menarik &amp; Bonus</p>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-wider text-stone-500 mb-3">Fasilitas Termasuk:</p>
+                            <ul class="space-y-2 text-sm text-stone-700">
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-600 mt-1"></i><span>Permainan Kering &amp; Permainan Basah</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-600 mt-1"></i><span>Trust Games &amp; Fun Game</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-600 mt-1"></i><span><strong>Two Line Bridge</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-600 mt-1"></i><span><strong>Archery / Panahan</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-600 mt-1"></i><span>Ice Breaking</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-600 mt-1"></i><span><strong>Hadiah Menarik</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-600 mt-1"></i><span>Documenter</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <a href="https://wa.me/6281326443432?text=Halo%20WOLF%20INDONESIA%2C%20saya%20tertarik%20memesan%20*PAKET%20MANIS%20-%20A*%20(Rp%202.300.000%20%2F%2030-50%20orang).%20Mohon%20info%20jadwal%20dan%20detailnya." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-wolf-gold to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white font-bold py-3.5 px-5 rounded-2xl transition-all shadow-md">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Pesan Paket Ini</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. PAKET MANIS - B (POPULER) -->
+                <div data-category="manis" class="package-card bg-white rounded-3xl border-2 border-indigo-600 shadow-xl hover:shadow-2xl transition-all flex flex-col justify-between overflow-hidden relative">
+                    <div class="bg-gradient-to-r from-indigo-700 to-purple-700 text-white px-6 py-4 flex items-center justify-between">
+                        <div>
+                            <span class="font-black tracking-wide text-lg block">PAKET MANIS - B</span>
+                            <span class="text-[11px] text-indigo-200 font-semibold">Favorit Gathering &amp; Outing</span>
+                        </div>
+                        <span class="text-xs bg-white/20 px-2.5 py-1 rounded-lg font-semibold">30-50 Orang</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-5 pb-5 border-b border-stone-100">
+                            <p class="text-xs text-stone-500 uppercase font-semibold">Investasi Paket</p>
+                            <p class="text-3xl font-black text-indigo-800 mt-1">Rp 2.800.000,-</p>
+                            <p class="text-xs text-emerald-700 font-semibold mt-1"><i class="fa-solid fa-star text-amber-500 mr-1"></i> Lengkap dengan Flying Fox &amp; Panahan</p>
+                        </div>
+                        <p class="text-xs font-bold uppercase tracking-wider text-stone-500 mb-3">Fasilitas Termasuk:</p>
+                        <ul class="space-y-2 text-sm text-stone-700">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-indigo-600 mt-1"></i><span>Permainan Kering &amp; Permainan Basah</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-indigo-600 mt-1"></i><span>Trust Games &amp; Fun Games</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-indigo-600 mt-1"></i><span><strong>Flying Fox</strong></span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-indigo-600 mt-1"></i><span><strong>Two Line Bridge</strong></span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-indigo-600 mt-1"></i><span><strong>Archery / Panahan</strong></span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-indigo-600 mt-1"></i><span>Ice Breaking</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-indigo-600 mt-1"></i><span>Hadiah Menarik &amp; Documenter</span></li>
+                        </ul>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <a href="https://wa.me/6281326443432?text=Halo%20WOLF%20INDONESIA%2C%20saya%20tertarik%20memesan%20*PAKET%20MANIS%20-%20B*%20(Rp%202.800.000%20%2F%2030-50%20orang).%20Mohon%20info%20jadwal%20dan%20detailnya." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center gap-2 bg-indigo-700 hover:bg-indigo-800 text-white font-bold py-3.5 px-5 rounded-2xl transition-colors shadow-md">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Pesan Paket Ini</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. PAKET ISTIMEWA - A (*FULL SERVICE) -->
+                <div data-category="istimewa" class="package-card bg-wolf-dark text-white rounded-3xl border-2 border-wolf-gold shadow-xl hover:shadow-2xl transition-all flex flex-col justify-between overflow-hidden">
+                    <div>
+                        <div class="bg-gradient-to-r from-wolf-maroon to-red-800 px-6 py-4">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="text-[11px] font-extrabold bg-amber-400 text-wolf-dark px-2.5 py-0.5 rounded-md uppercase tracking-wider">*FULL SERVICE</span>
+                                <span class="text-xs bg-white/15 px-2.5 py-1 rounded-lg font-semibold">30-50 Orang</span>
+                            </div>
+                            <span class="font-black tracking-wide text-lg block">PAKET ISTIMEWA - A</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="mb-5 pb-5 border-b border-white/15">
+                                <p class="text-xs text-stone-400 uppercase font-semibold">Investasi Paket</p>
+                                <p class="text-3xl font-black text-amber-400 mt-1">Rp 3.300.000,-</p>
+                                <p class="text-xs text-emerald-400 font-semibold mt-1"><i class="fa-solid fa-graduation-cap mr-1"></i> Termasuk Leadership Education (Materi)</p>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-wider text-stone-400 mb-3">Fasilitas Full Service:</p>
+                            <ul class="space-y-2 text-sm text-stone-200">
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span><strong>Leadership Education (Materi)</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span><strong>Team Building</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Trust Games &amp; Fun Games</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Two Line Bridge</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Archery / Panahan</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span><strong>Spider Web</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Ice Breaking, Hadiah Menarik &amp; Documenter</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <a href="https://wa.me/6281326443432?text=Halo%20WOLF%20INDONESIA%2C%20saya%20tertarik%20memesan%20*PAKET%20ISTIMEWA%20-%20A%20(FULL%20SERVICE)*%20(Rp%203.300.000%20%2F%2030-50%20orang).%20Mohon%20info%20jadwal%20dan%20detailnya." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-wolf-gold to-amber-500 hover:from-amber-500 hover:to-amber-400 text-wolf-dark font-extrabold py-3.5 px-5 rounded-2xl transition-all shadow-lg">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Pesan Paket Ini</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6. PAKET ISTIMEWA - B (*FULL SERVICE ULTIMATE) -->
+                <div data-category="istimewa" class="package-card bg-gradient-to-b from-wolf-darkRed to-wolf-dark text-white rounded-3xl border-2 border-amber-400 shadow-2xl transition-all flex flex-col justify-between overflow-hidden relative">
+                    <div>
+                        <div class="bg-gradient-to-r from-amber-500 to-wolf-gold text-wolf-dark px-6 py-4">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="text-[11px] font-black bg-wolf-dark text-amber-400 px-2.5 py-0.5 rounded-md uppercase tracking-wider">*FULL SERVICE TERLENGKAP</span>
+                                <span class="text-xs bg-black/15 px-2.5 py-1 rounded-lg font-bold">30-50 Orang</span>
+                            </div>
+                            <span class="font-black tracking-wide text-lg block">PAKET ISTIMEWA - B</span>
+                        </div>
+                        <div class="p-6">
+                            <div class="mb-5 pb-5 border-b border-white/15">
+                                <p class="text-xs text-stone-300 uppercase font-semibold">Investasi Paket</p>
+                                <p class="text-3xl font-black text-amber-400 mt-1">Rp 3.800.000,-</p>
+                                <p class="text-xs text-emerald-300 font-semibold mt-1"><i class="fa-solid fa-crown mr-1"></i> Semua Wahana + Leadership + Flying Fox</p>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-wider text-stone-300 mb-3">Fasilitas Full Service:</p>
+                            <ul class="space-y-2 text-sm text-stone-100">
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span><strong>Leadership Education (Materi)</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span><strong>Team Building</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Trust Games &amp; Fun Games</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span><strong>Flying Fox</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Two Line Bridge &amp; Archery / Panahan</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span><strong>Spider Web</strong></span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Ice Breaking, Hadiah Menarik &amp; Documenter</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <a href="https://wa.me/6281326443432?text=Halo%20WOLF%20INDONESIA%2C%20saya%20tertarik%20memesan%20*PAKET%20ISTIMEWA%20-%20B%20(FULL%20SERVICE)*%20(Rp%203.800.000%20%2F%2030-50%20orang).%20Mohon%20info%20jadwal%20dan%20detailnya." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-red-600 to-wolf-maroon hover:from-red-500 hover:to-red-700 text-white font-extrabold py-3.5 px-5 rounded-2xl border border-amber-400/50 transition-all shadow-lg">
+                            <i class="fa-brands fa-whatsapp text-lg text-emerald-300"></i>
+                            <span>Pesan Paket Ini</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Kotak Catatan & Syarat Ketentuan Paket -->
+            <div class="mt-12 bg-gradient-to-r from-wolf-maroon to-wolf-darkRed text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-wolf-gold/40">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+                    <div class="space-y-3">
+                        <h3 class="text-lg sm:text-xl font-black text-amber-300 flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <span>CATATAN &amp; KETENTUAN PAKET WOLF INDONESIA</span>
+                        </h3>
+                        <ol class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 text-sm text-stone-100 list-decimal list-inside">
+                            <li>Semua paket syarat dan ketentuan berlaku (<strong>*S&amp;K</strong>)</li>
+                            <li><strong>Semua paket ada bonus istimewa</strong></li>
+                            <li>Pelaksanaan dan lokasi berdasarkan koordinasi (<strong>*S&amp;K</strong>)</li>
+                            <li>Dapat request fasilitas diluar paket (<strong>*S&amp;K</strong>)</li>
+                            <li>Melayani segala bentuk request dan fasilitas sesuai hasil koordinasi (<strong>*S&amp;K</strong>)</li>
+                            <li>Melayani segala panggilan dan kerjasama diluar harga paket (<strong>*S&amp;K</strong>)</li>
+                            <li class="md:col-span-2 text-amber-200 font-medium">Informasi paket dapat berubah sewaktu-waktu</li>
+                        </ol>
+                    </div>
+                    <div class="shrink-0">
+                        <a href="https://wa.me/6281326443432?text=Halo%20WOLF%20INDONESIA%2C%20saya%20ingin%20request%20fasilitas%20custom%20%2F%20kerjasama%20kegiatan%20outbound." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-wolf-dark font-extrabold px-6 py-4 rounded-2xl shadow-lg transition-all">
+                            <i class="fa-solid fa-sliders"></i>
+                            <span>Request Custom Paket</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALERI KEGIATAN & SIMULASI BOOKING CEPAT ==================== -->
+    <section id="galeri" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Galeri Foto -->
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-wolf-forest/10 text-wolf-forest font-bold text-xs uppercase tracking-widest mb-3">
+                    Dokumentasi Lapangan
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-stone-900 tracking-tight">
+                    GALERI KESERUAN <span class="text-wolf-maroon">OUTDOOR ACTIVITIES</span>
+                </h2>
+                <p class="mt-3 text-stone-600 text-sm sm:text-base">
+                    Momen kekompakan, keceriaan, dan tantangan di alam terbuka bersama fasilitator berpengalaman WOLF INDONESIA.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-20">
+                <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md">
+                    <img src="https://images.unsplash.com/photo-1605540436563-5bca919ae766?auto=format&fit=crop&w=800&q=80" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/800x600/B48A1E/FFFFFF?text=High+Rope+%26+Flying+Fox';"
+                         alt="Peserta High Rope dan Flying Fox dengan Peralatan Safety Lengkap" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-5">
+                        <div>
+                            <span class="text-xs font-bold text-amber-400 uppercase">High Rope Challenge</span>
+                            <h4 class="text-white font-bold text-base">Flying Fox &amp; Keberanian</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md">
+                    <img src="https://images.unsplash.com/photo-1510925758641-869d353cecc7?auto=format&fit=crop&w=800&q=80" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/800x600/14532D/FFFFFF?text=Archery+Panahan';"
+                         alt="Archery Panahan" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-5">
+                        <div>
+                            <span class="text-xs font-bold text-amber-400 uppercase">Archery / Panahan</span>
+                            <h4 class="text-white font-bold text-base">Melatih Fokus &amp; Strategi</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/800x600/0284C7/FFFFFF?text=Permainan+Basah';"
+                         alt="Permainan Basah & Air" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-5">
+                        <div>
+                            <span class="text-xs font-bold text-sky-400 uppercase">Permainan Basah</span>
+                            <h4 class="text-white font-bold text-base">Keseruan Tantangan Air</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md">
+                    <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=800&q=80" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/800x600/D97706/FFFFFF?text=Kids+Education';"
+                         alt="Kids Education & Outing Class" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-5">
+                        <div>
+                            <span class="text-xs font-bold text-amber-400 uppercase">Kids Education &amp; Outing Class</span>
+                            <h4 class="text-white font-bold text-base">Edukasi Alam Ramah Anak</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden h-64 shadow-md">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/800x600/991B1B/FFFFFF?text=Family+Gathering';"
+                         alt="Family Gathering" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-5">
+                        <div>
+                            <span class="text-xs font-bold text-amber-400 uppercase">Family Gathering</span>
+                            <h4 class="text-white font-bold text-base">Kebersamaan Instansi &amp; Keluarga</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Simulasi Pemesanan Cepat -->
+            <div id="booking-form-section" class="bg-stone-900 rounded-3xl p-6 sm:p-10 lg:p-12 text-white shadow-2xl border border-stone-800">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    <div class="lg:col-span-5 space-y-4">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold uppercase tracking-wider">
+                            Respon Cepat via WhatsApp
+                        </span>
+                        <h3 class="text-2xl sm:text-3xl font-black leading-tight">
+                            SIMULASI &amp; FORM BOOKING CEPAT
+                        </h3>
+                        <p class="text-stone-400 text-sm sm:text-base leading-relaxed">
+                            Isi rencana kegiatan Anda di samping. Sistem akan otomatis menyusun format pesan pemesanan rapi dan menghubungkan Anda langsung ke WhatsApp Koordinator kami (<strong>Bara Partha</strong>).
+                        </p>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-4 space-y-2 text-sm">
+                            <div class="flex items-center gap-2.5 text-amber-400 font-semibold">
+                                <i class="fa-solid fa-headset"></i>
+                                <span>Konsultasi Lokasi &amp; Custom Program Gratis</span>
+                            </div>
+                            <p class="text-xs text-stone-400">
+                                Melayani panggilan lokasi ke seluruh area Jawa Timur, Jawa Tengah, dan sekitarnya sesuai koordinasi.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <form id="quick-booking-form" class="bg-wolf-card p-6 sm:p-8 rounded-2xl border border-white/10 space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="book-name" class="block text-xs font-semibold text-stone-300 uppercase mb-1.5">Nama Lengkap *</label>
+                                    <input type="text" id="book-name" required placeholder="Contoh: Budi Santoso"
+                                           class="w-full px-4 py-3 rounded-xl bg-stone-900 border border-stone-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                </div>
+                                <div>
+                                    <label for="book-org" class="block text-xs font-semibold text-stone-300 uppercase mb-1.5">Instansi / Sekolah / Komunitas *</label>
+                                    <input type="text" id="book-org" required placeholder="Contoh: PT Maju Jaya / SMA N 1"
+                                           class="w-full px-4 py-3 rounded-xl bg-stone-900 border border-stone-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="book-package" class="block text-xs font-semibold text-stone-300 uppercase mb-1.5">Pilihan Paket / Program *</label>
+                                    <select id="book-package" required
+                                            class="w-full px-4 py-3 rounded-xl bg-stone-900 border border-stone-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                        <option value="PAKET HEMAT - A (Rp 950.000,-)">PAKET HEMAT - A (Rp 950.000,-)</option>
+                                        <option value="PAKET HEMAT - B (Rp 1.500.000,-)">PAKET HEMAT - B (Rp 1.500.000,-)</option>
+                                        <option value="PAKET MANIS - A (Rp 2.300.000,-)">PAKET MANIS - A (Rp 2.300.000,-)</option>
+                                        <option value="PAKET MANIS - B (Rp 2.800.000,-)" selected>PAKET MANIS - B (Rp 2.800.000,-)</option>
+                                        <option value="PAKET ISTIMEWA - A FULL SERVICE (Rp 3.300.000,-)">PAKET ISTIMEWA - A (*FULL SERVICE - Rp 3.300.000,-)</option>
+                                        <option value="PAKET ISTIMEWA - B FULL SERVICE (Rp 3.800.000,-)">PAKET ISTIMEWA - B (*FULL SERVICE - Rp 3.800.000,-)</option>
+                                        <option value="Custom Program / LDK / Open Trip / Request Khusus">Custom Program / LDK / Open Trip / Request Khusus</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="book-pax" class="block text-xs font-semibold text-stone-300 uppercase mb-1.5">Estimasi Jumlah Peserta *</label>
+                                    <input type="number" id="book-pax" min="10" value="40" required placeholder="Contoh: 40"
+                                           class="w-full px-4 py-3 rounded-xl bg-stone-900 border border-stone-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="book-date" class="block text-xs font-semibold text-stone-300 uppercase mb-1.5">Rencana Tanggal Kegiatan *</label>
+                                    <input type="date" id="book-date" required
+                                           class="w-full px-4 py-3 rounded-xl bg-stone-900 border border-stone-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                </div>
+                                <div>
+                                    <label for="book-location" class="block text-xs font-semibold text-stone-300 uppercase mb-1.5">Preferensi Lokasi / Area</label>
+                                    <input type="text" id="book-location" placeholder="Jombang / Semarang / Lokasi Sendiri"
+                                           class="w-full px-4 py-3 rounded-xl bg-stone-900 border border-stone-700 text-white text-sm focus:outline-none focus:border-amber-500">
+                                </div>
+                            </div>
+
+                            <div id="form-feedback" class="hidden p-3 rounded-xl bg-emerald-900/50 border border-emerald-500/40 text-emerald-200 text-xs"></div>
+
+                            <button type="submit" class="w-full inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-emerald-600 to-wolf-forest hover:from-emerald-500 hover:to-emerald-700 text-white font-extrabold py-4 px-6 rounded-xl shadow-lg transition-all transform hover:-translate-y-0.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Kirim Simulasi Booking ke WhatsApp</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== KONTAK & LOKASI BASECAMP ==================== -->
+    <section id="kontak" class="py-20 bg-stone-100 border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-wolf-maroon/10 text-wolf-maroon font-bold text-xs uppercase tracking-widest mb-3">
+                    Hubungi Kami
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-stone-900 tracking-tight">
+                    KONTAK RESMI &amp; <span class="text-wolf-maroon">LOKASI BASECAMP</span>
+                </h2>
+                <p class="mt-3 text-stone-600 text-sm sm:text-base">
+                    Siap melayani koordinasi survei lokasi, penawaran proposal kegiatan, dan konsultasi program outbound Anda.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Kontak Person WhatsApp -->
+                <div class="bg-white p-6 rounded-3xl border border-stone-200 shadow-md hover:shadow-xl transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <p class="text-xs font-bold text-stone-400 uppercase tracking-wider">Kontak Person &amp; WhatsApp</p>
+                    <h3 class="text-lg font-black text-stone-900 mt-1">Bara Partha</h3>
+                    <p class="text-sm font-semibold text-emerald-700 mt-0.5">+62 813-2644-3432</p>
+                    <div class="mt-4 flex items-center gap-2">
+                        <a href="https://wa.me/6281326443432" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white px-3.5 py-2 rounded-xl transition-colors">
+                            <span>Chat WhatsApp</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                        <button onclick="copyPhoneNumber()" class="text-xs font-semibold bg-stone-100 hover:bg-stone-200 text-stone-700 px-3 py-2 rounded-xl transition-colors" title="Salin Nomor">
+                            <i class="fa-regular fa-copy"></i> Salin
+                        </button>
+                    </div>
+                    <p id="copy-status" class="text-[11px] text-emerald-600 font-semibold mt-2 hidden">Nomor berhasil disalin!</p>
+                </div>
+
+                <!-- Instagram Resmi -->
+                <div class="bg-white p-6 rounded-3xl border border-stone-200 shadow-md hover:shadow-xl transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-pink-100 text-pink-600 flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <p class="text-xs font-bold text-stone-400 uppercase tracking-wider">Instagram Official</p>
+                    <h3 class="text-lg font-black text-stone-900 mt-1">@wolfindonesia_official</h3>
+                    <p class="text-xs text-stone-500 mt-1">Lihat update dokumentasi kegiatan terbaru kami di Instagram.</p>
+                    <div class="mt-4">
+                        <a href="https://www.instagram.com/wolfindonesia_official" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-xs font-bold bg-gradient-to-r from-pink-600 to-purple-600 hover:opacity-90 text-white px-3.5 py-2 rounded-xl transition-opacity">
+                            <span>Kunjungi Instagram</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Basecamp 1 Jombang -->
+                <div class="bg-white p-6 rounded-3xl border border-stone-200 shadow-md hover:shadow-xl transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-red-100 text-wolf-maroon flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <p class="text-xs font-bold text-wolf-maroon uppercase tracking-wider">Basecamp 1 (Jawa Timur)</p>
+                    <h3 class="text-lg font-black text-stone-900 mt-1">Kabupaten Jombang</h3>
+                    <p class="text-sm text-stone-600 mt-1 leading-relaxed">
+                        Basecamp 1: Karangan, Kec. Bareng - Jombang, Jawa Timur
+                    </p>
+                    <div class="mt-4">
+                        <a href="https://maps.google.com/?q=Karangan,+Kec.+Bareng,+Jombang,+Jawa+Timur" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-xs font-bold text-wolf-maroon hover:underline">
+                            <span>Buka di Google Maps</span>
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Basecamp 2 Semarang -->
+                <div class="bg-white p-6 rounded-3xl border border-stone-200 shadow-md hover:shadow-xl transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-100 text-wolf-gold flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <p class="text-xs font-bold text-wolf-gold uppercase tracking-wider">Basecamp 2 (Jawa Tengah)</p>
+                    <h3 class="text-lg font-black text-stone-900 mt-1">Kota Semarang</h3>
+                    <p class="text-sm text-stone-600 mt-1 leading-relaxed">
+                        Basecamp 2: Palebon, Kec. Pedurungan - Kota Semarang, Jawa Tengah
+                    </p>
+                    <div class="mt-4">
+                        <a href="https://maps.google.com/?q=Palebon,+Kec.+Pedurungan,+Kota+Semarang,+Jawa+Tengah" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-700 hover:underline">
+                            <span>Buka di Google Maps</span>
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER PROFESIONAL ==================== -->
+    <footer class="bg-wolf-dark text-stone-300 pt-16 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <!-- Brand Info -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-xl bg-wolf-maroon p-1.5 flex items-center justify-center border border-wolf-gold/40">
+                            <svg viewBox="0 0 100 100" class="w-full h-full fill-white" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M18 14 L34 26 L50 22 L66 26 L82 14 L76 36 L86 46 L78 54 L84 64 L70 68 L64 84 L50 94 L36 84 L30 68 L16 64 L22 54 L14 46 L24 36 Z" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+                                <path d="M23 22 L35 32 L50 28 L65 32 L77 22 L70 38 L78 46 L68 50 L62 42 L50 46 L38 42 L32 50 L22 46 L30 38 Z" fill="white"/>
+                                <polygon points="32,43 44,47 36,50" fill="#8B0000"/>
+                                <polygon points="68,43 56,47 64,50" fill="#8B0000"/>
+                                <polygon points="45,57 55,57 50,63" fill="white"/>
+                                <path d="M36 66 L50 63 L64 66 L58 76 L50 72 L42 76 Z" fill="white"/>
+                                <path d="M33 75 L42 82 L50 78 L58 82 L67 75 L60 88 L50 93 L40 88 Z" fill="white"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="text-white font-black text-2xl tracking-wider">WOLF <span class="text-red-500">INDONESIA</span></span>
+                            <p class="text-xs text-amber-400 font-semibold">Wildlife Offered Learning &amp; Friendship</p>
+                        </div>
+                    </div>
+                    <p class="font-serif italic text-xl text-white">“Refresh &amp; Success”</p>
+                    <p class="text-sm text-stone-400 leading-relaxed">
+                        Penyedia layanan jasa Outbound Training, Latihan Dasar Kepemimpinan, Family Gathering, Team Building, dan Outdoor Activities terpercaya untuk perusahaan, instansi, sekolah, dan keluarga.
+                    </p>
+                </div>
+
+                <!-- Navigasi Cepat -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Navigasi Cepat</h4>
+                    <ul class="space-y-2 text-sm text-stone-400">
+                        <li><a href="#beranda" class="hover:text-amber-400 transition-colors">Beranda</a></li>
+                        <li><a href="#program" class="hover:text-amber-400 transition-colors">10 Program Unggulan</a></li>
+                        <li><a href="#permainan" class="hover:text-amber-400 transition-colors">Jenis Permainan Outbound</a></li>
+                        <li><a href="#paket" class="hover:text-amber-400 transition-colors">Daftar Paket Harga 2026</a></li>
+                        <li><a href="#galeri" class="hover:text-amber-400 transition-colors">Galeri &amp; Simulasi Booking</a></li>
+                    </ul>
+                </div>
+
+                <!-- Basecamp & Kontak -->
+                <div class="lg:col-span-4 space-y-3">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Basecamp &amp; Kontak</h4>
+                    <ul class="space-y-2.5 text-sm text-stone-400">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-red-500 mt-1"></i>
+                            <span><strong>Basecamp 1:</strong> Karangan, Kec. Bareng - Jombang, Jawa Timur</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-amber-400 mt-1"></i>
+                            <span><strong>Basecamp 2:</strong> Palebon, Kec. Pedurungan - Kota Semarang, Jawa Tengah</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-emerald-400"></i>
+                            <span>Bara Partha (+62 813-2644-3432)</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-instagram text-pink-400"></i>
+                            <span>@wolfindonesia_official</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+                <p>&copy; 2026 <strong>WOLF INDONESIA</strong> (Wildlife Offered Learning &amp; Friendship). Hak Cipta Dilindungi.</p>
+                <p>Refresh &amp; Success • Professional Outdoor Activities Provider</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6281326443432?text=Halo%20WOLF%20INDONESIA%2C%20saya%20ingin%20bertanya%20mengenai%20paket%20kegiatan%20outbound." 
+       target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp WOLF INDONESIA"
+       class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center text-2xl shadow-2xl shadow-emerald-950/80 transition-transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- ==================== JAVASCRIPT INTERAKTIVITAS ==================== -->
+    <script>
+        // 1. Toggle Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Filter Tab Kategori Paket Harga
+        function filterPackages(category) {
+            const cards = document.querySelectorAll('.package-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.classList.remove('bg-white', 'text-stone-700', 'border', 'border-stone-300');
+                    btn.classList.add('bg-wolf-maroon', 'text-white', 'shadow-md');
+                } else {
+                    btn.classList.remove('bg-wolf-maroon', 'text-white', 'shadow-md');
+                    btn.classList.add('bg-white', 'text-stone-700', 'border', 'border-stone-300');
+                }
+            });
+
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // 3. Simulasi Form Booking Cepat -> Redirect WhatsApp
+        const bookingForm = document.getElementById('quick-booking-form');
+        const formFeedback = document.getElementById('form-feedback');
+
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            try {
+                const name = document.getElementById('book-name').value.trim();
+                const org = document.getElementById('book-org').value.trim();
+                const pkg = document.getElementById('book-package').value;
+                const pax = document.getElementById('book-pax').value.trim();
+                const date = document.getElementById('book-date').value;
+                const location = document.getElementById('book-location').value.trim() || 'Sesuai Koordinasi';
+
+                const message = 
+                    `Halo *WOLF INDONESIA* (Bara Partha),\n` +
+                    `Saya ingin melakukan booking / konsultasi kegiatan outdoor:\n\n` +
+                    `• *Nama:* ${name}\n` +
+                    `• *Instansi/Komunitas:* ${org}\n` +
+                    `• *Pilihan Paket:* ${pkg}\n` +
+                    `• *Estimasi Peserta:* ${pax} orang\n` +
+                    `• *Rencana Tanggal:* ${date}\n` +
+                    `• *Preferensi Lokasi:* ${location}\n\n` +
+                    `Mohon informasi ketersediaan jadwal dan detail selanjutnya. Terima kasih!`;
+
+                const encodedMessage = encodeURIComponent(message);
+                const waUrl = `https://wa.me/6281326443432?text=${encodedMessage}`;
+
+                formFeedback.textContent = 'Mengarahkan Anda ke WhatsApp resmi WOLF INDONESIA...';
+                formFeedback.classList.remove('hidden');
+
+                window.open(waUrl, '_blank', 'noopener,noreferrer');
+            } catch (err) {
+                formFeedback.textContent = 'Terjadi kendala saat membuka WhatsApp. Silakan hubungi langsung ke +62 813-2644-3432.';
+                formFeedback.classList.remove('hidden');
+            }
+        });
+
+        // 4. Salin Nomor Telepon (Kompatibel Iframe)
+        function copyPhoneNumber() {
+            const phoneText = '+62 813-2644-3432';
+            const tempInput = document.createElement('input');
+            tempInput.value = phoneText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const statusEl = document.getElementById('copy-status');
+            statusEl.classList.remove('hidden');
+            setTimeout(() => {
+                statusEl.classList.add('hidden');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
